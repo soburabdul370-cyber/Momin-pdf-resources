@@ -1,0 +1,6 @@
+{
+  "name": "Momin PDF Search",
+  "description": "Fast offline PDF library and full-text search dashboard with blue-and-white adaptive desktop and mobile layouts, bookmarks, recent searches, and built-in PDF viewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

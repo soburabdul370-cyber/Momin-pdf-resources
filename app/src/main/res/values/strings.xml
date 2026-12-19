@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Momin PDF Search</string>
+    <string name="brand_momin">MOMIN</string>
+    <string name="brand_pdf_search">PDF SEARCH</string>
+    <string name="brand_tagline">Smart Search • Smart Access</string>
+    <string name="hero_subtitle">Find Any Information from Your PDFs Instantly</string>
+    <string name="search_placeholder">Search for anything…</string>
+    <string name="search_button">Search</string>
+    <string name="popular_searches">Popular Searches</string>
+    <string name="see_all">See All</string>
+    <string name="offline_banner_title">Works Offline Too!</string>
+    <string name="offline_banner_subtitle">Search anytime, anywhere</string>
+    <string name="footer_copyright">© 2026 MOMIN PDF SEARCH. All Rights Reserved.</string>
+    <string name="footer_credit">Made with ❤ by Momin07</string>
+    <string name="default_user_name">Momin07</string>
+    <string name="default_user_role">Smart Search • Smart Access</string>
+</resources>
